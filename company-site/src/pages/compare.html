@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="styles/project-comparison.css">
+<script src="scripts/project-comparison.js" defer></script>
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Compare project options</h1>
+    <p>See what each project typically includes and what you can prepare before discussing scope with DynamicFix.</p>
+  </div>
+</section>
+<section class="section wrap comparison" aria-labelledby="comparison-title">
+  <h2 id="comparison-title">Choose what to compare</h2>
+  <fieldset id="compare-controls" hidden>
+    <legend>Show project types</legend>
+    <label><input type="checkbox" value="website" checked> Websites &amp; e-commerce</label>
+    <label><input type="checkbox" value="software" checked> Custom software</label>
+    <label><input type="checkbox" value="marketing" checked> Digital marketing</label>
+  </fieldset>
+  <p id="compare-status" role="status" hidden></p>
+  <div class="comparison-scroll" tabindex="0" role="region" aria-label="Project comparison table">
+    <table>
+      <caption>Typical scope by project type</caption>
+      <thead><tr><th scope="col">Scope</th><th scope="col" data-project="website">Websites &amp; e-commerce</th><th scope="col" data-project="software">Custom software</th><th scope="col" data-project="marketing">Digital marketing</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Choose this for</th><td data-project="website">A company site, product catalogue or online store.</td><td data-project="software">A repeatable workflow that needs shared records, approvals or reports.</td><td data-project="marketing">A campaign that needs a landing page and measurable enquiries.</td></tr>
+        <tr><th scope="row">What to prepare</th><td data-project="website">Your logo, page content, product information and contact details.</td><td data-project="software">Current spreadsheets or tools, user roles and sample reports.</td><td data-project="marketing">Your offer, target audience, channels and conversion goal.</td></tr>
+        <tr><th scope="row">Typical deliverables</th><td data-project="website">Responsive pages, forms, catalogue filters or a checkout flow as scoped.</td><td data-project="software">Role-based screens, data entry and reports or exports.</td><td data-project="marketing">Campaign plan, landing page and enquiry tracking setup.</td></tr>
+        <tr><th scope="row">Review before launch</th><td data-project="website">Mobile navigation, enquiry delivery and product details.</td><td data-project="software">User permissions, saved records and report totals.</td><td data-project="marketing">Enquiry flow, campaign attribution and the conversion report.</td></tr>
+        <tr><th scope="row">Discuss your project</th><td data-project="website"><a href="contact.html?service=Websites+%26+e-commerce">Website enquiry</a></td><td data-project="software"><a href="contact.html?service=Custom+software">Software enquiry</a></td><td data-project="marketing"><a href="contact.html?service=Digital+marketing">Marketing enquiry</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <a class="button primary comparison-brief" href="project-brief.html">Build a project brief</a>
+</section>
