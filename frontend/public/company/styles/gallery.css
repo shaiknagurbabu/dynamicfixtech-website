@@ -1,0 +1,46 @@
+.gallery-heading{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem}
+.gallery-heading h2{margin-bottom:.6rem}
+.gallery-heading p{color:var(--muted);margin:0}
+.gallery-controls{display:flex;gap:.55rem}
+.gallery-controls .button{background:white;border-color:var(--line);color:var(--ink);min-height:44px}
+.gallery-controls .button:not(:disabled):hover{background:var(--light);border-color:#829ad1}
+.gallery-controls .button:disabled{opacity:.5;cursor:default}
+.gallery-track{
+  display:grid;
+  grid-auto-flow:column;
+  grid-auto-columns:calc((100% - 2rem)/3);
+  align-items:stretch;
+  gap:1rem;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding-block:.25rem .85rem;
+  scrollbar-color:#8fa5d0 #edf2fb;
+}
+.gallery-card{min-width:0;scroll-snap-align:start;background:white;border:1px solid var(--line);border-radius:.8rem;overflow:hidden}
+.gallery-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#dbe5f6}
+.gallery-card h3{margin:1rem 1rem .55rem}
+.gallery-card h3 a{text-decoration:none}
+.gallery-card h3 a:hover{text-decoration:underline}
+.gallery-card p{margin:0 1rem 1rem;color:var(--muted)}
+@media(max-width:950px){.gallery-track{grid-auto-columns:calc((100% - 1rem)/2)}}
+@media(max-width:575px){.gallery-track{grid-auto-columns:88%}}
+.gallery-open{display:block;width:100%;padding:0;border:0;background:transparent}
+.gallery-open:not(:disabled){cursor:zoom-in}
+.gallery-open:focus-visible{outline-offset:-4px}
+.gallery-viewer{
+  width:min(860px,calc(100% - 1.5rem));
+  max-height:calc(100dvh - 1.5rem);
+  padding:clamp(.75rem,3vw,1.6rem);
+  border:1px solid var(--line);
+  border-radius:.8rem;
+  color:var(--ink);
+  background:white;
+}
+.gallery-viewer::backdrop{background:#071226cf}
+.gallery-viewer h2{font-size:clamp(1.2rem,4vw,1.85rem);margin:0}
+.gallery-viewer img{width:100%;height:auto;max-height:53dvh;object-fit:contain;background:#eef3fb;border-radius:.5rem}
+.gallery-viewer p{margin:.75rem 0;color:var(--muted)}
+.viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.viewer-bar:first-child{margin-bottom:.75rem}
+.viewer-bar .button{color:var(--ink);border-color:var(--line);background:#fff;padding-inline:.7rem}
+.viewer-bar .button:hover{background:var(--light)}

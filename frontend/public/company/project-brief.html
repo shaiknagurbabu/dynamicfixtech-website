@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Prepare a project brief, download a copy or share it with DynamicFix on WhatsApp.">
+<meta name="theme-color" content="#0c1528">
+<title>Project Brief | DynamicFix</title>
+<link rel="icon" type="image/png" href="assets/dynamicfix-logo.png">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/sections.css">
+<link rel="stylesheet" href="styles/experience.css">
+<link rel="stylesheet" href="styles/responsive.css">
+<script src="scripts/solution-selection.js" defer></script>
+<script src="scripts/whatsapp-enquiry.js" defer></script>
+<script src="scripts/experience.js" defer></script>
+<script src="scripts/project-brief.js" defer></script>
+<script src="scripts/support.js" defer></script>
+<link rel="stylesheet" href="styles/gallery.css">
+<script src="scripts/gallery.js" defer></script>
+<script src="scripts/gallery-viewer.js" defer></script>
+<script src="scripts/site-search.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap navbar">
+    <a class="brand" href="index.html" aria-label="DynamicFix home"><img class="brand-logo" src="assets/dynamicfix-logo.png" width="40" height="40" alt="">Dynamic<span>Fix</span></a>
+    <button type="button" class="button outline menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="company.html">Company</a>
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="industries.html">Industries</a>
+      <a href="project-brief.html" aria-current="page">Project brief</a>
+      <a href="support.html">Support</a>
+      <a href="search.html">Search</a>
+      <a class="mobile-contact" href="contact.html">Contact</a>
+    </nav>
+    <a class="button outline desktop-contact" href="contact.html">Contact us</a>
+  </div>
+</header>
+<main id="main">
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Build a project brief</h1>
+    <p>Describe what you need, preview the brief and download a copy or share it with DynamicFix.</p>
+  </div>
+</section>
+<section class="section contact" aria-label="Project brief builder">
+  <div class="wrap contact-grid">
+    <form id="brief-form" action="https://wa.me/917075044554">
+      <label>Your name<input name="person" autocomplete="name" required maxlength="100"></label>
+      <label>Company or organisation<input name="company" autocomplete="organization" maxlength="120"></label>
+      <label>Project type<select name="type" required>
+        <option value="">Select a project type</option><option>Custom software</option><option>Website or e-commerce</option><option>Digital marketing</option><option>Other project</option>
+      </select></label>
+      <label>Target timeline<select name="timeline">
+        <option value="">Select a timeline</option><option>Within one month</option><option>One to three months</option><option>Flexible</option>
+      </select></label>
+      <fieldset class="brief-features">
+        <legend>Features you need</legend>
+        <label><input type="checkbox" name="feature" value="Customer website or product catalogue"> Customer website or product catalogue</label>
+        <label><input type="checkbox" name="feature" value="User accounts and permissions"> User accounts and permissions</label>
+        <label><input type="checkbox" name="feature" value="Dashboards and reports"> Dashboards and reports</label>
+        <label><input type="checkbox" name="feature" value="Enquiry and campaign tracking"> Enquiry and campaign tracking</label>
+        <label><input type="checkbox" name="feature" value="Integrations and data import"> Integrations and data import</label>
+      </fieldset>
+      <label>What should the project achieve?<textarea name="goal" rows="4" maxlength="1200" required></textarea></label>
+      <button class="button primary" type="submit">Preview brief</button>
+      <noscript><p>Use the <a href="contact.html">contact page</a> to discuss your brief.</p></noscript>
+    </form>
+    <div class="tool-preview" id="brief-preview">
+      <h2>Brief preview</h2>
+      <p id="brief-status" role="status">Fill out the form and select Preview brief.</p>
+      <pre id="brief-text" tabindex="-1" hidden></pre>
+      <div class="actions" id="brief-actions" hidden>
+        <button class="button outline" id="download-brief" type="button">Download brief</button>
+        <a class="button primary" id="share-brief">Continue to WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap corporate-footer">
+    <div><strong class="footer-brand"><img class="brand-logo" src="assets/dynamicfix-logo.png" width="40" height="40" alt="">DynamicFix Tech Innovation Private Limited</strong><p>Guntur, Andhra Pradesh</p></div>
+    <nav aria-label="Footer navigation">
+      <a href="company.html">Company</a>
+      <a href="services.html">Services</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="industries.html">Industries</a>
+      <a href="project-brief.html" aria-current="page">Project brief</a>
+      <a href="support.html">Support</a>
+      <a href="search.html">Search</a>
+      <a href="contact.html#faq">FAQs</a>
+    </nav>
+    <div><a href="tel:+917075044554">+91 70750 44554</a><br><a href="https://wa.me/917075044554">Chat on WhatsApp</a></div>
+  </div>
+  <div class="wrap footer"><small>© 2026 DynamicFix Tech Innovation Private Limited</small></div>
+</footer>
+</body>
+</html>

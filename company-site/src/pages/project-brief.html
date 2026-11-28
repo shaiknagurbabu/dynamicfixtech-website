@@ -1,0 +1,40 @@
+<section class="page-intro">
+  <div class="wrap">
+    <h1>Build a project brief</h1>
+    <p>Describe what you need, preview the brief and download a copy or share it with DynamicFix.</p>
+  </div>
+</section>
+<section class="section contact" aria-label="Project brief builder">
+  <div class="wrap contact-grid">
+    <form id="brief-form" action="https://wa.me/917075044554">
+      <label>Your name<input name="person" autocomplete="name" required maxlength="100"></label>
+      <label>Company or organisation<input name="company" autocomplete="organization" maxlength="120"></label>
+      <label>Project type<select name="type" required>
+        <option value="">Select a project type</option><option>Custom software</option><option>Website or e-commerce</option><option>Digital marketing</option><option>Other project</option>
+      </select></label>
+      <label>Target timeline<select name="timeline">
+        <option value="">Select a timeline</option><option>Within one month</option><option>One to three months</option><option>Flexible</option>
+      </select></label>
+      <fieldset class="brief-features">
+        <legend>Features you need</legend>
+        <label><input type="checkbox" name="feature" value="Customer website or product catalogue"> Customer website or product catalogue</label>
+        <label><input type="checkbox" name="feature" value="User accounts and permissions"> User accounts and permissions</label>
+        <label><input type="checkbox" name="feature" value="Dashboards and reports"> Dashboards and reports</label>
+        <label><input type="checkbox" name="feature" value="Enquiry and campaign tracking"> Enquiry and campaign tracking</label>
+        <label><input type="checkbox" name="feature" value="Integrations and data import"> Integrations and data import</label>
+      </fieldset>
+      <label>What should the project achieve?<textarea name="goal" rows="4" maxlength="1200" required></textarea></label>
+      <button class="button primary" type="submit">Preview brief</button>
+      <noscript><p>Use the <a href="contact.html">contact page</a> to discuss your brief.</p></noscript>
+    </form>
+    <div class="tool-preview" id="brief-preview">
+      <h2>Brief preview</h2>
+      <p id="brief-status" role="status">Fill out the form and select Preview brief.</p>
+      <pre id="brief-text" tabindex="-1" hidden></pre>
+      <div class="actions" id="brief-actions" hidden>
+        <button class="button outline" id="download-brief" type="button">Download brief</button>
+        <a class="button primary" id="share-brief">Continue to WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
