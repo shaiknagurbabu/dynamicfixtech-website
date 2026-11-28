@@ -23,6 +23,8 @@
 <script src="scripts/gallery-viewer.js" defer></script>
 <script src="scripts/site-search.js" defer></script>
 <link rel="stylesheet" href="styles/theme.css">
+<link rel="stylesheet" href="styles/navbar.css">
+<script src="scripts/navbar.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,23 +33,34 @@
     <a class="brand" href="index.html" aria-label="DynamicFix home"><img class="brand-logo" src="assets/dynamicfix-logo.png" width="40" height="40" alt="">Dynamic<span>Fix</span></a>
     <button type="button" class="button outline menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
     <nav id="primary-nav" aria-label="Main navigation">
-      <a href="company.html">Company</a>
-      <a href="services.html">Services</a>
-      <a href="solutions.html">Solutions</a>
-      <a href="industries.html">Industries</a>
-      <a href="project-brief.html" aria-current="page">Project brief</a>
-      <a href="support.html">Support</a>
-      <a href="search.html">Search</a>
-      <a class="mobile-contact" href="contact.html">Contact</a>
-      <label class="theme-control" hidden>Theme
-        <select id="site-theme">
-          <option value="system">System</option>
-          <option value="light">Light</option>
-          <option value="dark">Dark</option>
-        </select>
-      </label>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="company.html">Company</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="industries.html">Industries</a>
+        <details class="nav-tools">
+          <summary>Project tools</summary>
+          <div class="nav-dropdown">
+            <a href="compare.html">Compare project options</a>
+            <a href="checklist.html">Readiness checklist</a>
+            <a href="project-brief.html" aria-current="page">Build a project brief</a>
+            <a href="support.html">Project support</a>
+          </div>
+        </details>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-search" href="search.html">Search</a>
+        <label class="theme-control" hidden><span class="sr-only">Color theme</span>
+          <select id="site-theme">
+            <option value="system">System theme</option>
+            <option value="light">Light theme</option>
+            <option value="dark">Dark theme</option>
+          </select>
+        </label>
+        <a class="button primary nav-contact" href="contact.html">Contact us</a>
+      </div>
     </nav>
-    <a class="button outline desktop-contact" href="contact.html">Contact us</a>
   </div>
 </header>
 <main id="main">

@@ -21,4 +21,3 @@
 [data-theme="dark"] :is(.gallery-controls .button:not(:disabled),.viewer-bar .button):hover{background:var(--light)}
 [data-theme="dark"] .gallery-track{scrollbar-color:#748fbd var(--panel)}
 [data-theme="dark"] .gallery-viewer img{background:#0b1425}
-@media(max-width:1150px){.theme-control{align-self:center;justify-self:start}}

@@ -1,32 +1,7 @@
 (() => {
-  const menu = document.querySelector('.menu-toggle');
-  const nav = document.querySelector('#primary-nav');
   const filters = document.querySelector('.solution-filters');
   const solutions = [...document.querySelectorAll('[data-category]')];
   const status = document.querySelector('#filter-status');
-
-  function setMenu(open) {
-    menu.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-  }
-
-  menu.hidden = false;
-  menu.addEventListener('click', () => {
-    setMenu(menu.getAttribute('aria-expanded') === 'false');
-  });
-  nav.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
-      setMenu(false);
-      menu.focus();
-    }
-  });
-  for (const link of nav.querySelectorAll('a')) {
-    link.addEventListener('click', () => {
-      if (!nav.classList.contains('is-open')) return;
-      setMenu(false);
-
-    });
-  }
 
   const filterButtons = filters ? [...filters.querySelectorAll('button')] : [];
   if (filters) filters.hidden = false;
