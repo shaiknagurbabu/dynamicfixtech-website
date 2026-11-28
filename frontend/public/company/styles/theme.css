@@ -1,0 +1,24 @@
+.theme-control{display:flex;align-items:center;gap:.4rem;font-size:.875rem}
+.theme-control select{padding:.35rem .4rem;min-height:44px;color:#fff;background:#172843;border-color:#536a92}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#eef4ff;
+  --muted:#bbc9e2;
+  --navy:#080f1e;
+  --light:#243958;
+  --line:#405475;
+  --surface:#17253c;
+  --panel:#132037;
+  --field:#101c30;
+  --link:#a8c4ff;
+}
+[data-theme="dark"] body{background:#0d1729}
+[data-theme="dark"] :is(.cards article,.directory-grid article,.gallery-card,.gallery-viewer,.contact form,.tool-preview pre,.comparison table,.checklist fieldset,.skip){background:var(--surface);border-color:var(--line)}
+[data-theme="dark"] :is(.process,.contact,.company-focus,.comparison thead){background:var(--panel)}
+[data-theme="dark"] :is(input,select,textarea){background:var(--field);border-color:var(--line)}
+[data-theme="dark"] :is(.cards a,.phone,.comparison td a,.contact .project-context,.process li::before,.icon,.eyebrow){color:var(--link)}
+[data-theme="dark"] :is(.gallery-controls .button,.viewer-bar .button){background:var(--surface);border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] :is(.gallery-controls .button:not(:disabled),.viewer-bar .button):hover{background:var(--light)}
+[data-theme="dark"] .gallery-track{scrollbar-color:#748fbd var(--panel)}
+[data-theme="dark"] .gallery-viewer img{background:#0b1425}
+@media(max-width:1150px){.theme-control{align-self:center;justify-self:start}}

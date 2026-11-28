@@ -84,7 +84,7 @@
   font:inherit;
 }
 #brief-preview{scroll-margin-block:1.5rem}
-@media(max-width:1020px){
+@media(max-width:1150px){
   .navbar{flex-wrap:wrap;min-height:0;padding-block:.8rem}
   .navbar .menu-toggle:not([hidden]){display:inline-flex;margin-left:auto}
   .navbar .desktop-contact{display:none}

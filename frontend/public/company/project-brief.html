@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#0c1528">
 <title>Project Brief | DynamicFix</title>
 <link rel="icon" type="image/png" href="assets/dynamicfix-logo.png">
+<script src="scripts/theme.js"></script>
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/layout.css">
 <link rel="stylesheet" href="styles/sections.css">
@@ -21,6 +22,7 @@
 <script src="scripts/gallery.js" defer></script>
 <script src="scripts/gallery-viewer.js" defer></script>
 <script src="scripts/site-search.js" defer></script>
+<link rel="stylesheet" href="styles/theme.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,6 +39,13 @@
       <a href="support.html">Support</a>
       <a href="search.html">Search</a>
       <a class="mobile-contact" href="contact.html">Contact</a>
+      <label class="theme-control" hidden>Theme
+        <select id="site-theme">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </label>
     </nav>
     <a class="button outline desktop-contact" href="contact.html">Contact us</a>
   </div>
