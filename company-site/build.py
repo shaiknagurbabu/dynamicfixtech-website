@@ -17,6 +17,7 @@ PAGES = {
     "solutions": ("Solutions", "Explore DynamicFix solutions for HR, recruitment, site operations and sales."),
     "industries": ("Industries", "Explore business workflows for construction, retail and recruitment."),
     "project-brief": ("Project Brief", "Prepare a project brief, download a copy or share it with DynamicFix on WhatsApp."),
+    "checklist": ("Project Readiness Checklist", "Prepare the information DynamicFix needs to scope and review your project."),
     "compare": ("Compare Project Options", "Compare DynamicFix website, custom software and digital marketing projects."),
     "search": ("Search", "Find DynamicFix services, business solutions and project tools."),
     "support": ("Support", "Contact DynamicFix for support with an existing website, application or campaign."),

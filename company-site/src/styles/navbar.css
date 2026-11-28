@@ -1,0 +1,43 @@
+.top{position:sticky;top:0;z-index:10;border-bottom:1px solid #293954}
+html{scroll-padding-top:6rem}
+.navbar{min-height:74px;gap:1.5rem}
+.navbar .brand{flex:none}
+.navbar .menu-toggle{display:none}
+#primary-nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex:1;min-width:0}
+.nav-links,.nav-actions{display:flex;align-items:center;gap:clamp(.45rem,1.05vw,.95rem)}
+.nav-links>a,.nav-search,.nav-tools summary{
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  padding:.35rem .42rem;
+  border-radius:.4rem;
+  white-space:nowrap;
+  font-size:.92rem;
+  text-decoration:none;
+}
+.nav-links>a:hover,.nav-search:hover,.nav-tools summary:hover,.nav-dropdown a:hover{background:#1e3050;color:#fff;text-decoration:none}
+.navbar a[aria-current="page"],.nav-tools:has([aria-current="page"])>summary{color:#b9cdff;background:#203253;text-decoration:none}
+.navbar .brand[aria-current="page"]{background:transparent;color:white}
+.nav-tools{position:relative}
+.nav-tools summary{cursor:pointer;gap:.45rem;list-style:none}
+.nav-tools summary::-webkit-details-marker{display:none}
+.nav-tools summary::after{content:"";width:.42rem;height:.42rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.nav-tools[open] summary::after{transform:rotate(225deg) translate(-1px,-1px)}
+.nav-dropdown{position:absolute;top:calc(100% + .4rem);left:0;min-width:14rem;padding:.4rem;background:#14223a;border:1px solid #415478;border-radius:.6rem;box-shadow:0 12px 30px #0005}
+.nav-dropdown a{display:flex;align-items:center;min-height:44px;padding:.35rem .6rem;border-radius:.35rem}
+.nav-contact{white-space:nowrap;padding:.55rem .75rem}
+@media(max-width:1090px){
+  .navbar{flex-wrap:wrap;min-height:64px;padding-block:.65rem;gap:.6rem}
+  .navbar .menu-toggle:not([hidden]){display:inline-flex;margin-left:auto}
+  #primary-nav{width:100%;flex:auto;display:grid;gap:.65rem;max-height:calc(100dvh - 80px);overflow:auto;border-top:1px solid #35445f;padding-top:.55rem}
+  .menu-toggle:not([hidden]) + #primary-nav:not(.is-open){display:none}
+  .nav-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem .5rem}
+  .nav-actions{flex-wrap:wrap;border-top:1px solid #35445f;padding-top:.55rem}
+  .nav-dropdown{position:static;min-width:0;box-shadow:none}
+  .nav-tools[open]{grid-column:1/-1}
+  .nav-tools summary{white-space:normal}
+}
+@media(max-width:360px){
+  .nav-actions{gap:.4rem}
+  .nav-contact{padding-inline:.55rem}
+}

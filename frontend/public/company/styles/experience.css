@@ -1,6 +1,5 @@
 [hidden]{display:none!important}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.menu-toggle,.mobile-contact{display:none}
 .hero{
   position:relative;
   background:radial-gradient(ellipse at 80% 30%,#233e78 0%,transparent 58%),var(--navy);
@@ -84,16 +83,6 @@
   font:inherit;
 }
 #brief-preview{scroll-margin-block:1.5rem}
-@media(max-width:1020px){
-  .navbar{flex-wrap:wrap;min-height:0;padding-block:.8rem}
-  .navbar .menu-toggle:not([hidden]){display:inline-flex;margin-left:auto}
-  .navbar .desktop-contact{display:none}
-  .navbar .menu-toggle:not([hidden]) + nav:not(.is-open){display:none}
-  .navbar nav{order:3;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .8rem;border-top:1px solid #35445f;padding-top:.45rem}
-  .navbar nav a{display:flex;align-items:center;min-height:44px}
-  .mobile-contact{display:inline-flex}
-}
-
 .directory-search{margin-bottom:1.5rem;max-width:42rem}
 .directory-search input{min-height:48px}
 .directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}

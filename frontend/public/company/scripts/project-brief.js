@@ -36,7 +36,7 @@
     share.href = whatsapp.href;
     preview.hidden = false;
     actions.hidden = false;
-    status.textContent = 'Your brief is ready to download or share.';
+    status.textContent = 'Your brief is ready to copy, download, print, or share.';
     preview.focus();
   });
 
@@ -57,4 +57,22 @@
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
+
+  document.querySelector('#copy-brief').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(preview.textContent);
+      status.textContent = 'Brief copied to the clipboard.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(preview);
+      const selection = window.getSelection();
+      if (selection) {
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      status.textContent = 'Automatic copy is unavailable. You can select and copy the brief above.';
+    }
+  });
+
+  document.querySelector('#print-brief').addEventListener('click', () => window.print());
 })();

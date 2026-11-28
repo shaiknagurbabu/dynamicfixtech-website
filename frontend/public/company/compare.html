@@ -7,6 +7,7 @@
 <meta name="theme-color" content="#0c1528">
 <title>Compare Project Options | DynamicFix</title>
 <link rel="icon" type="image/png" href="assets/dynamicfix-logo.png">
+<script src="scripts/theme.js"></script>
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/layout.css">
 <link rel="stylesheet" href="styles/sections.css">
@@ -21,6 +22,9 @@
 <script src="scripts/gallery.js" defer></script>
 <script src="scripts/gallery-viewer.js" defer></script>
 <script src="scripts/site-search.js" defer></script>
+<link rel="stylesheet" href="styles/theme.css">
+<link rel="stylesheet" href="styles/navbar.css">
+<script src="scripts/navbar.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -29,16 +33,36 @@
     <a class="brand" href="index.html" aria-label="DynamicFix home"><img class="brand-logo" src="assets/dynamicfix-logo.png" width="40" height="40" alt="">Dynamic<span>Fix</span></a>
     <button type="button" class="button outline menu-toggle" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
     <nav id="primary-nav" aria-label="Main navigation">
-      <a href="company.html">Company</a>
-      <a href="services.html">Services</a>
-      <a href="solutions.html">Solutions</a>
-      <a href="industries.html">Industries</a>
-      <a href="project-brief.html">Project brief</a>
-      <a href="support.html">Support</a>
-      <a href="search.html">Search</a>
-      <a class="mobile-contact" href="contact.html">Contact</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="company.html">Company</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="industries.html">Industries</a>
+        <details class="nav-tools">
+          <summary>Project tools</summary>
+          <div class="nav-dropdown">
+            <a href="compare.html" aria-current="page">Compare project options</a>
+            <a href="checklist.html">Readiness checklist</a>
+            <a href="project-brief.html">Build a project brief</a>
+            <a href="support.html">Project support</a>
+          </div>
+        </details>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-search" href="search.html">Search</a>
+        <label class="theme-control" data-mode="system" title="Color theme: System" hidden>
+          <span class="sr-only">Color theme</span>
+          <span class="theme-icon" aria-hidden="true"></span>
+          <select id="site-theme">
+            <option value="system">System theme</option>
+            <option value="light">Light theme</option>
+            <option value="dark">Dark theme</option>
+          </select>
+        </label>
+        <a class="button primary nav-contact" href="contact.html">Contact us</a>
+      </div>
     </nav>
-    <a class="button outline desktop-contact" href="contact.html">Contact us</a>
   </div>
 </header>
 <main id="main">
@@ -72,7 +96,7 @@
       </tbody>
     </table>
   </div>
-  <a class="button primary comparison-brief" href="project-brief.html">Build a project brief</a>
+  <div class="actions comparison-brief"><a class="button primary" href="project-brief.html">Build a project brief</a><a class="button outline" href="checklist.html">Open the readiness checklist</a></div>
 </section>
 </main>
 <footer>

@@ -1,0 +1,9 @@
+#brief-draft-status{margin:0}
+.draft-controls .button{background:transparent;color:var(--ink);border-color:var(--line)}
+.draft-controls .button:hover{background:var(--light)}
+@media print{
+  body:has(#brief-actions:not([hidden])){background:white!important;color:#111!important}
+  body:has(#brief-actions:not([hidden])) :is(.top,footer,.page-intro,#brief-form,#brief-actions,#brief-status,#brief-preview h2){display:none!important}
+  body:has(#brief-actions:not([hidden])) :is(.contact,.contact-grid,#brief-preview,#brief-text){display:block;width:auto;margin:0;padding:0;background:white!important;color:#111!important;border:0;box-shadow:none}
+  #brief-text{white-space:pre-wrap;overflow-wrap:anywhere;font:11pt/1.5 system-ui,sans-serif}
+}
