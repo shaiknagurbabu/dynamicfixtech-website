@@ -6,7 +6,7 @@ You can also deploy the contents of `dist/` to any static web host.
 ## Edit the source
 
 - `src/index.template.html` contains the shared page shell.
-- `src/pages/` contains the Home, Company, Services, Solutions, Industries, Project Brief, Support, Search and Contact page templates.
+- `src/pages/` contains the Home, Company, Services, Solutions, Industries, Project Brief, Support, Compare, Search and Contact page templates.
 - `build.py` defines page titles and descriptions.
 - `src/sections/` contains separate HTML files for the header, hero, services, solutions, process, about, FAQs, contact and footer.
 - `src/styles/` contains base, layout, section and responsive CSS.

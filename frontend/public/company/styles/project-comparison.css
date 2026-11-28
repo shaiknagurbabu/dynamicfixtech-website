@@ -1,0 +1,14 @@
+.comparison fieldset{display:flex;flex-wrap:wrap;gap:.65rem 1.5rem;border:1px solid var(--line);border-radius:.65rem;padding:.9rem 1rem;margin:0 0 .65rem}
+.comparison fieldset label{display:flex;align-items:center;gap:.5rem;min-height:44px}
+.comparison fieldset input{width:auto;min-width:1rem;min-height:1rem}
+.comparison legend{font-weight:700;padding:0 .3rem}
+#compare-status{color:var(--muted);margin-bottom:1rem}
+.comparison-scroll{overflow:auto;border:1px solid var(--line);border-radius:.65rem}
+.comparison table{width:100%;border-collapse:collapse;background:white}
+.comparison caption{text-align:left;font-weight:700;padding:.85rem 1rem}
+.comparison thead{background:#eaf1ff}
+.comparison th,.comparison td{text-align:left;vertical-align:top;padding:.85rem 1rem;border-top:1px solid var(--line);line-height:1.5}
+.comparison td{min-width:12rem}
+.comparison tbody th{min-width:9.25rem}
+.comparison td a{font-weight:700;color:#2149a6}
+.comparison-brief{margin-top:1.25rem}
