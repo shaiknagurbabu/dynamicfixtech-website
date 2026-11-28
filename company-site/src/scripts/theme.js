@@ -21,11 +21,20 @@
   document.addEventListener('DOMContentLoaded', () => {
     const control = document.querySelector('#site-theme');
     if (!control) return;
+    const label = control.closest('label');
+    function updateIcon() {
+      label.dataset.mode = preference;
+      const name = control.selectedOptions[0].textContent;
+      label.title = 'Color theme: ' + name.replace(' theme', '');
+    }
+
     control.value = preference;
-    control.closest('label').hidden = false;
+    updateIcon();
+    label.hidden = false;
     control.addEventListener('change', () => {
       preference = control.value;
       apply();
+      updateIcon();
       try {
         localStorage.setItem(key, preference);
       } catch {

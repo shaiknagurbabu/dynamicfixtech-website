@@ -26,7 +26,6 @@ html{scroll-padding-top:6rem}
 .nav-dropdown{position:absolute;top:calc(100% + .4rem);left:0;min-width:14rem;padding:.4rem;background:#14223a;border:1px solid #415478;border-radius:.6rem;box-shadow:0 12px 30px #0005}
 .nav-dropdown a{display:flex;align-items:center;min-height:44px;padding:.35rem .6rem;border-radius:.35rem}
 .nav-contact{white-space:nowrap;padding:.55rem .75rem}
-.theme-control select{min-width:7.4rem}
 @media(max-width:1090px){
   .navbar{flex-wrap:wrap;min-height:64px;padding-block:.65rem;gap:.6rem}
   .navbar .menu-toggle:not([hidden]){display:inline-flex;margin-left:auto}
