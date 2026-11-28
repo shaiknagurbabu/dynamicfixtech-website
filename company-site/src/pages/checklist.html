@@ -1,0 +1,36 @@
+<link rel="stylesheet" href="styles/readiness-checklist.css">
+<script src="scripts/readiness-checklist.js" defer></script>
+<section class="page-intro">
+  <div class="wrap"><h1>Project readiness checklist</h1><p>Gather the information that will help DynamicFix scope your website, software or marketing project.</p></div>
+</section>
+<section class="section wrap checklist" aria-labelledby="checklist-title">
+  <h2 id="checklist-title">Before your first project call</h2>
+  <div id="checklist-summary" hidden>
+    <label for="checklist-progress" id="checklist-count" role="status">0 of 8 prepared</label>
+    <progress id="checklist-progress" value="0" max="8"></progress>
+    <p id="checklist-storage"></p>
+  </div>
+  <div class="cards">
+    <fieldset>
+      <legend>Goals and scope</legend>
+      <label><input type="checkbox" value="goal"> Write down the main problem or goal.</label>
+      <label><input type="checkbox" value="audience"> Identify who will use the website, software or campaign.</label>
+      <label><input type="checkbox" value="features"> List the features you need in the first release.</label>
+    </fieldset>
+    <fieldset>
+      <legend>Materials and access</legend>
+      <label><input type="checkbox" value="assets"> Gather relevant logos, product details or sample content.</label>
+      <label><input type="checkbox" value="systems"> List existing systems or spreadsheets the project must work with.</label>
+      <label><input type="checkbox" value="owner"> Identify who manages the domain, accounts or data.</label>
+    </fieldset>
+    <fieldset>
+      <legend>Timeline and review</legend>
+      <label><input type="checkbox" value="timeline"> Note your target launch date and any deadlines.</label>
+      <label><input type="checkbox" value="reviewer"> Choose who will review the work and approve launch.</label>
+    </fieldset>
+  </div>
+  <div class="actions checklist-actions">
+    <a class="button primary" href="project-brief.html">Build a project brief</a>
+    <button type="button" class="button outline" id="checklist-reset" hidden>Reset checklist</button>
+  </div>
+</section>
